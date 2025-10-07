@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MS Filipino Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" type="image/png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1604909052948-92a3f7e9c03c') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #8b0000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #a52a2a;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 60px auto;
+      text-align: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* MENU SECTION */
+    .menu-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .menu-card {
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: scale(1.03);
+    }
+
+    .menu-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .menu-card h3 {
+      margin: 10px 0 5px;
+      color: #8b0000;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin: 40px 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      height: 200px;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* RESERVATION FORM */
+    .reservation-form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .reservation-form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #8b0000;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    button {
+      background-color: #8b0000;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #a52a2a;
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #8b0000;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+
+    footer a:hover {
+      color: #ffd700;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.3rem;
+      }
+      .container {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MS Filipino Restaurant</h1>
+    <p>Authentic Flavors of the Philippines by Mark Steven Londres</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="about">
+    <h2>Welcome to MS Filipino Restaurant</h2>
+    <p>Experience traditional Filipino cuisine made with passion and love. From savory dishes to refreshing drinks and sweet desserts, we bring you the comforting taste of home in every bite.</p>
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Restaurant Interior">
+  </div>
+
+  <div class="container" id="menu">
+    <h2>Our Filipino Favorites</h2>
+
+    <h3>Main Courses</h3>
+    <div class="menu-section">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90" alt="Adobo">
+        <h3>Chicken Adobo</h3>
+        <p>Tender chicken simmered in soy sauce, vinegar, and garlic.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1604909052948-92a3f7e9c03c" alt="Sinigang">
+        <h3>Sinigang na Baboy</h3>
+        <p>Hearty pork stew with sour tamarind broth and fresh vegetables.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1617196036034-87c67d9f8d14" alt="Kare-Kare">
+        <h3>Kare-Kare</h3>
+        <p>Classic peanut stew with oxtail and vegetables served with bagoong.</p>
+      </div>
+    </div>
+
+    <h3>Drinks</h3>
+    <div class="menu-section">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1627308595181-996d3a4a4a28" alt="Buko Juice">
+        <h3>Buko Juice</h3>
+        <p>Refreshing natural coconut juice served chilled.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c" alt="Sago't Gulaman">
+        <h3>Sago’t Gulaman</h3>
+        <p>Sweet drink with tapioca pearls and gelatin cubes.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1613477913229-c9a4c7e4e9cd" alt="Calamansi Juice">
+        <h3>Calamansi Juice</h3>
+        <p>Zesty and refreshing Filipino citrus juice.</p>
+      </div>
+    </div>
+
+    <h3>Desserts</h3>
+    <div class="menu-section">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Leche Flan">
+        <h3>Leche Flan</h3>
+        <p>Rich and creamy caramel custard dessert.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1590080875831-29d9b8f95a0c" alt="Halo-Halo">
+        <h3>Halo-Halo</h3>
+        <p>Mixed shaved ice dessert with fruits, beans, and leche flan topping.</p>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1633576692565-d3b1d4d6c7e4" alt="Bibingka">
+        <h3>Bibingka</h3>
+        <p>Soft rice cake baked in banana leaves, topped with cheese and salted egg.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1590080875831-29d9b8f95a0c" alt="Halo-Halo">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Restaurant Table">
+      <img src="https://images.unsplash.com/photo-1565958011705-44e211f04adf" alt="Filipino Dish">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Dining Setup">
+    </div>
+  </div>
+
+  <div class="container" id="reservation">
+    <div class="reservation-form">
+      <h2>Reserve Your Table</h2>
+      <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" placeholder="09XXXXXXXXX" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="yourname@example.com" required>
+
+        <label for="date">Date of Reservation:</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Time of Reservation:</label>
+        <input type="time" id="time" required>
+
+        <label for="guests">Number of Guests:</label>
+        <input type="number" id="guests" min="1" required>
+
+        <label for="requests">Special Requests:</label>
+        <textarea id="requests" rows="3" placeholder="Any special request? (optional)"></textarea>
+
+        <button type="submit">Submit Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Find Us</h2>
+    <p>📍 123 Main Street, Tagaytay City, Philippines</p>
+    <p>📞 (02) 123-4567 | ✉️ info@msfilipino.com</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3852.5127333363875!2d120.936!3d14.096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd77d6a7cfaafd%3A0xf4cde4a93f4925b!2sTagaytay%20City!5e0!3m2!1sen!2sph!4v1696854040947!5m2!1sen!2sph"></iframe>
+  </div>
+
+  <footer>
+    <p>© 2025 MS Filipino Restaurant | Owned by Mark Steven Londres</p>
+    <div>
+      <a href="#">🌐 Facebook</a>
+      <a href="#">📸 Instagram</a>
+      <a href="#">🐦 Twitter</a>
+    </div>
+  </footer>
+</body>
+</html>
